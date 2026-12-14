@@ -1,0 +1,53 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Wanbo Davinci 1 Pro",
+        "description": "Enter the projector IP address and the IR remote entity used to send commands.",
+        "data": {
+          "name": "Name",
+          "host": "Projector IP address",
+          "remote_entity": "Remote entity"
+        },
+        "data_description": {
+          "host": "Used for ADB and power-state detection.",
+          "remote_entity": "Broadlink IR remote, e.g. remote.my_broadlink_remote."
+        }
+      }
+    },
+    "error": {
+      "invalid_host": "Invalid IP address or hostname",
+      "remote_not_found": "Remote entity not found"
+    },
+    "abort": {
+      "already_configured": "A projector with this address is already configured"
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Projector settings",
+        "data": {
+          "host": "Projector IP address",
+          "remote_entity": "Remote entity"
+        }
+      }
+    },
+    "error": {
+      "invalid_host": "Invalid IP address or hostname",
+      "remote_not_found": "Remote entity not found"
+    }
+  },
+  "services": {
+    "send_key": {
+      "name": "Send key",
+      "description": "Sends a remote key to the projector (IR and/or ADB).",
+      "fields": {
+        "key": {
+          "name": "Key",
+          "description": "Remote key code."
+        }
+      }
+    }
+  }
+}

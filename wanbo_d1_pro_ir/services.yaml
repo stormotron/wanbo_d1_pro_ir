@@ -1,0 +1,34 @@
+send_key:
+  target:
+    entity:
+      integration: wanbo_d1_pro_ir
+      domain: media_player
+  fields:
+    key:
+      required: true
+      example: OK
+      selector:
+        select:
+          mode: dropdown
+          options:
+          - POWER
+          - INPUT
+          - SETTINGS
+          - ASSISTANT
+          - LEFT
+          - UP
+          - RIGHT
+          - DOWN
+          - OK
+          - BACK
+          - TOOLS
+          - HOME
+          - VOLUP
+          - VOLDOWN
+          - MUTE
+          - FOCUSUP
+          - FOCUSDOWN
+          - YOUTUBE
+          - NETFLIX
+          - PRIME
+          - DISNEY

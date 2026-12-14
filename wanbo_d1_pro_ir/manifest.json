@@ -1,0 +1,12 @@
+{
+  "domain": "wanbo_d1_pro_ir",
+  "name": "Wanbo Davinci 1 Pro",
+  "codeowners": [],
+  "config_flow": true,
+  "dependencies": ["remote", "http", "frontend"],
+  "documentation": "",
+  "integration_type": "device",
+  "iot_class": "local_polling",
+  "requirements": ["adb-shell[async]>=0.4.4"],
+  "version": "0.0.1"
+}

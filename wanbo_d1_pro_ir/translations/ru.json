@@ -1,0 +1,53 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Wanbo Davinci 1 Pro",
+        "description": "Укажите IP-адрес проектора и ИК-пульт (remote), через который отправляются команды.",
+        "data": {
+          "name": "Название",
+          "host": "IP-адрес проектора",
+          "remote_entity": "Пульт ДУ (remote)"
+        },
+        "data_description": {
+          "host": "Нужен для ADB и проверки включённости.",
+          "remote_entity": "ИК-пульт Broadlink, например remote.my_broadlink_remote."
+        }
+      }
+    },
+    "error": {
+      "invalid_host": "Некорректный IP-адрес или имя хоста",
+      "remote_not_found": "Сущность remote не найдена"
+    },
+    "abort": {
+      "already_configured": "Проектор с этим адресом уже добавлен"
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Настройки проектора",
+        "data": {
+          "host": "IP-адрес проектора",
+          "remote_entity": "Пульт ДУ (remote)"
+        }
+      }
+    },
+    "error": {
+      "invalid_host": "Некорректный IP-адрес или имя хоста",
+      "remote_not_found": "Сущность remote не найдена"
+    }
+  },
+  "services": {
+    "send_key": {
+      "name": "Отправить клавишу",
+      "description": "Отправляет кнопку пульта на проектор (IR и/или ADB).",
+      "fields": {
+        "key": {
+          "name": "Клавиша",
+          "description": "Код кнопки пульта."
+        }
+      }
+    }
+  }
+}
